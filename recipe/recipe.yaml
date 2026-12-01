@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: Panoply
-  version: "5.10.3"
+  version: "5.10.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://www.giss.nasa.gov/tools/panoply/download/PanoplyJ-${{ version }}.tgz
-  sha256: fdc9ae5c739af5fff60bbb4d76f116f26b4ce4ad1fe155b9032a4023e3284e1d
+  sha256: eb3f526fa3a6004e0a2fe64c95f13642215c4479ef751e8c29f7e0ebe97b20f6
 
 build:
   number: 0
